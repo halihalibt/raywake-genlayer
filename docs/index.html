@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Raywake · GenLayer</title
+  ><link rel="stylesheet" href="style.css" />
+  <body>
+    <main>
+      <header>
+        <b>◈ &nbsp; R A Y W A K E</b
+        ><button id="wallet" data-title="Connect pilot"></button>
+      </header>
+      <section>
+        <div class="intro">
+          <small>OPTICAL PUZZLE &nbsp; / &nbsp; 01 — 03</small>
+          <h1>Catch the <br /><em>light.</em></h1>
+          <p>
+            Tap a tile to rotate its mirror. Light every star and reach the ring
+            on the right. Try to use fewer mirrors.
+          </p>
+          <select id="stage" aria-label="Chamber">
+            <option value="0">01　First light</option>
+            <option value="1">02　Undertow</option>
+            <option value="2">03　High tide</option></select
+          ><button id="reset">↺ Reset</button>
+        </div>
+        <div class="panel">
+          <div class="field">
+            <div id="grid"></div>
+            <svg viewBox="0 0 100 100">
+              <polyline
+                id="beam"
+                stroke="currentColor"
+                fill="none"
+                stroke-width=".65"
+              /></svg
+            ><span id="gate"></span>
+          </div>
+          <header><b id="count"></b><span id="cost"></span></header>
+          <button id="send">Record solution &nbsp; ↗</button>
+        </div>
+      </section>
+      <footer>
+        <div>
+          Studionet · 61999 &nbsp; / &nbsp; Public input · Protocol deposit up
+          to 0.03 test GEN &nbsp; <a id="contract">Contract ↗</a>
+        </div>
+        <p role="status" id="notice"></p>
+        <a id="tx"></a>
+        <select id="case" aria-label="Example">
+          <option>one</option>
+          <option>two</option>
+          <option>three</option></select
+        ><button id="sample">Read chain example</button>
+        <details id="result">
+          <summary>Finalized record</summary>
+          <pre id="record"></pre>
+        </details>
+      </footer>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
