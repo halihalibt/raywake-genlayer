@@ -1,6 +1,6 @@
 import { createClient } from "genlayer-js";
 import { studionet } from "genlayer-js/chains";
-const address = "0x0Ee43b7C170899C2Fe170B0BaB7e9838703d0094",
+const address = "0x69DA8e01B076eaF6f06467F26b6dB437acA29e0c",
   rpc = "https://studio.genlayer.com/api",
   explorer = "https://explorer-studio.genlayer.com/",
   key = "track" + address,
@@ -74,6 +74,7 @@ async function read(owner, label) {
   return v;
 }
 function show(v) {
+  explain(v);
   el("record").textContent = JSON.stringify(v, null, 2);
   el("result").open = true;
 }
@@ -148,7 +149,7 @@ async function track(t) {
   update();
 }
 el("send").onclick = async () => {
-  const input = payload(),
+  const input = structuredClone(payload()),
     owner = user,
     label = "r" + crypto.randomUUID().replaceAll("-", "").slice(0, 16);
   if (!input || busy || !owner) return;
@@ -216,8 +217,16 @@ const levels = [
 let stage = 0,
   board = Array(25).fill("."),
   won = false;
+let challenge = null,
+  requestId = 0;
 function payload() {
-  return won ? [stage, board.join("")] : null;
+  if (el("mode").value === "make") {
+    const rule = el("rule").value.trim();
+    return rule.length >= 10 ? [stage, rule] : null;
+  }
+  return won && challenge && challenge.input[0] === stage
+    ? [stage, board.join(""), challenge.owner + ":" + challenge.label]
+    : null;
 }
 function reset() {
   board.fill(".");
@@ -279,10 +288,92 @@ function draw() {
   el("gate").style.top = 10 + goal * 20 + "%";
   update();
 }
+function explain(v) {
+  const verdict = el("verdict");
+  verdict.hidden = false;
+  const key = v.owner + ":" + v.label;
+  verdict.textContent =
+    v.proof.status === "OPEN"
+      ? "Share this challenge ID · " + key + "\n" + v.input[1]
+      : v.proof.status +
+        " · " +
+        v.proof.route.mirrors +
+        " mirrors · " +
+        v.proof.route.path.length +
+        " cells";
+  if (v.proof.status === "OPEN") {
+    el("ref").value = key;
+    loadGame(key);
+  } else loadGame(v.proof.challenge);
+}
+async function loadGame(ref) {
+  const id = ++requestId;
+  challenge = null;
+  update();
+  el("score").textContent = "";
+  el("brief").textContent = "Reading finalized challenge…";
+  try {
+    const [owner, label] = ref.trim().split(":");
+    if (!/^0x[0-9a-f]{40}$/i.test(owner) || !label)
+      throw Error("Use an address:label ID.");
+    const game = await read(owner, label);
+    if (id !== requestId) return;
+    if (game.proof.status !== "OPEN")
+      throw Error("Choose a published challenge.");
+    challenge = game;
+    stage = game.input[0];
+    el("stage").value = String(stage);
+    el("brief").textContent = game.input[1];
+    el("score").textContent =
+      game.proof.entries +
+      " entries · " +
+      (game.proof.champion
+        ? "Best " + game.proof.best + " · " + game.proof.champion
+        : "No winner yet");
+    el("ref").value = game.owner + ":" + game.label;
+    el("mode").value = "play";
+    mode();
+    reset();
+  } catch (e) {
+    if (id === requestId) el("brief").textContent = e.message;
+  }
+}
+function mode() {
+  const make = el("mode").value === "make";
+  el("make").hidden = !make;
+  el("join").hidden = make;
+  el("send").textContent = make ? "Publish challenge ↗" : "Enter challenge ↗";
+  if (!make && challenge && stage !== challenge.input[0]) {
+    stage = challenge.input[0];
+    el("stage").value = stage;
+    reset();
+  }
+  update();
+}
+el("mode").onchange = () => {
+  if (el("mode").value === "make") ++requestId;
+  else if (!challenge || stage !== challenge.input[0]) {
+    challenge = null;
+    loadGame(
+      "0x4f05720358643dfa19b157fea5743bbef60a3bd4:" +
+        ["one", "seven", "eight"][stage],
+    );
+  }
+  mode();
+};
+el("rule").oninput = update;
+el("load").onclick = () => loadGame(el("ref").value);
 el("reset").onclick = reset;
 el("stage").onchange = (e) => {
   stage = Number(e.target.value);
+  ++requestId;
   reset();
+  if (el("mode").value === "play")
+    loadGame(
+      "0x4f05720358643dfa19b157fea5743bbef60a3bd4:" +
+        ["one", "seven", "eight"][stage],
+    );
 };
 draw();
+loadGame("0x4f05720358643dfa19b157fea5743bbef60a3bd4:one");
 if (localStorage.getItem(key)) track(JSON.parse(localStorage.getItem(key)));

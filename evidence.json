@@ -1,188 +1,338 @@
 [
   {
     "label": "deploy",
-    "hash": "0x1d3f2f93c1129b7b4eda3e3ff18f0781c10461ec10b0d46a24eed1584d6de609",
-    "link": "https://explorer-studio.genlayer.com/transactions/0x1d3f2f93c1129b7b4eda3e3ff18f0781c10461ec10b0d46a24eed1584d6de609",
+    "hash": "0x434e084388789fa8b066eaa333ad0c6f9d85c2e34763344a066614cd583e95a7",
+    "link": "https://explorer-studio.genlayer.com/transactions/0x434e084388789fa8b066eaa333ad0c6f9d85c2e34763344a066614cd583e95a7",
     "sender": "0x4f05720358643Dfa19B157FeA5743Bbef60A3bd4",
-    "contract": "0x0Ee43b7C170899C2Fe170B0BaB7e9838703d0094",
+    "contract": "0x69DA8e01B076eaF6f06467F26b6dB437acA29e0c",
     "status": "FINALIZED",
     "result": "MAJORITY_AGREE",
     "execution": "SUCCESS",
     "leader_only": false,
     "votes": {
-      "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
-      "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
-      "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+      "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+      "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+      "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
       "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
-      "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+      "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle"
     },
     "deposit_wei": "25000000000008470",
-    "sha256": "5c76c1613d6f2059c17d91d346752961d76347a99a4adb81f3f1a728d4382b29"
+    "sha256": "446434ee1638ea9d9b1fe26af71e6bdd3172b8bbafaeabd7d85fad9fddb8d0c1"
   },
   {
     "label": "one",
-    "hash": "0x0894db0babd01e392bfc6b6a1b7d5ed197ae0c0d21192c11f83d63c53714bbdb",
-    "link": "https://explorer-studio.genlayer.com/transactions/0x0894db0babd01e392bfc6b6a1b7d5ed197ae0c0d21192c11f83d63c53714bbdb",
+    "hash": "0x6a419b922cc5b90e752305865a7a1fd28a257497ed737ac3cc683e93d955182b",
+    "link": "https://explorer-studio.genlayer.com/transactions/0x6a419b922cc5b90e752305865a7a1fd28a257497ed737ac3cc683e93d955182b",
     "sender": "0x4f05720358643Dfa19B157FeA5743Bbef60A3bd4",
-    "contract": "0x0Ee43b7C170899C2Fe170B0BaB7e9838703d0094",
+    "contract": "0x69DA8e01B076eaF6f06467F26b6dB437acA29e0c",
     "status": "FINALIZED",
     "result": "MAJORITY_AGREE",
     "execution": "SUCCESS",
     "leader_only": false,
     "votes": {
-      "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
-      "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
-      "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+      "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+      "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
       "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
-      "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree"
+      "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+      "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle"
     },
     "deposit_wei": "25000000000008470",
     "latest-final": {
       "input": [
         0,
-        "...../...\\/...\\.........."
+        "Skim above the central stone without ever touching the top row."
       ],
       "label": "one",
       "owner": "0x4f05720358643dfa19b157fea5743bbef60a3bd4",
       "proof": {
-        "mirrors": 4,
-        "path": [
-          10,
-          5,
-          6,
-          7,
-          8,
-          9,
-          14
-        ]
-      }
-    }
-  },
-  {
-    "label": "two",
-    "hash": "0x8078f6c838d2a24b0cb8172b29971d803de86a78461f156b88ed3c7357f3190a",
-    "link": "https://explorer-studio.genlayer.com/transactions/0x8078f6c838d2a24b0cb8172b29971d803de86a78461f156b88ed3c7357f3190a",
-    "sender": "0x4f05720358643Dfa19B157FeA5743Bbef60A3bd4",
-    "contract": "0x0Ee43b7C170899C2Fe170B0BaB7e9838703d0094",
-    "status": "FINALIZED",
-    "result": "MAJORITY_AGREE",
-    "execution": "SUCCESS",
-    "leader_only": false,
-    "votes": {
-      "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
-      "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
-      "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
-      "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
-      "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
-    },
-    "deposit_wei": "25000000000008470",
-    "latest-final": {
-      "input": [
-        1,
-        "/...\\...///.......\\......"
-      ],
-      "label": "two",
-      "owner": "0x4f05720358643dfa19b157fea5743bbef60a3bd4",
-      "proof": {
-        "mirrors": 6,
-        "path": [
-          10,
-          5,
-          0,
-          1,
-          2,
-          3,
-          4,
-          9,
-          8,
-          13,
-          18,
-          19
-        ]
+        "best": 4,
+        "champion": "0x4f05720358643dfa19b157fea5743bbef60a3bd4:two",
+        "entries": 1,
+        "status": "OPEN"
       }
     }
   },
   {
     "label": "three",
-    "hash": "0xf68dad084bca9a30ebc95236d19d2441f03c691ff10ace64cd6a769c6313d79b",
-    "link": "https://explorer-studio.genlayer.com/transactions/0xf68dad084bca9a30ebc95236d19d2441f03c691ff10ace64cd6a769c6313d79b",
+    "hash": "0x9c8243a7ee34aab3abfb166f4bde68f2e237dc4228170a8540bf5c24e3211a1f",
+    "link": "https://explorer-studio.genlayer.com/transactions/0x9c8243a7ee34aab3abfb166f4bde68f2e237dc4228170a8540bf5c24e3211a1f",
     "sender": "0x4f05720358643Dfa19B157FeA5743Bbef60A3bd4",
-    "contract": "0x0Ee43b7C170899C2Fe170B0BaB7e9838703d0094",
+    "contract": "0x69DA8e01B076eaF6f06467F26b6dB437acA29e0c",
     "status": "FINALIZED",
     "result": "MAJORITY_AGREE",
     "execution": "SUCCESS",
     "leader_only": false,
     "votes": {
       "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
-      "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
-      "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
-      "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
-      "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+      "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+      "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+      "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+      "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
     },
     "deposit_wei": "25000000000008470",
     "latest-final": {
       "input": [
-        2,
-        ".../\\.....\\...\\.....\\../."
+        0,
+        "Reach the top edge at least once before leaving."
       ],
       "label": "three",
       "owner": "0x4f05720358643dfa19b157fea5743bbef60a3bd4",
       "proof": {
-        "mirrors": 6,
-        "path": [
-          10,
-          15,
-          20,
-          21,
-          22,
-          23,
-          18,
-          13,
-          8,
-          3,
-          4,
-          9,
-          14
-        ]
+        "best": 26,
+        "champion": "",
+        "entries": 1,
+        "status": "OPEN"
       }
     }
   },
   {
-    "label": "r983863b8bd344bc6",
-    "hash": "0x94910e78fe86985c92bd954f9c541a3cc4bf057fe7ca46952be0a665c95f9dda",
-    "link": "https://explorer-studio.genlayer.com/transactions/0x94910e78fe86985c92bd954f9c541a3cc4bf057fe7ca46952be0a665c95f9dda",
+    "label": "five",
+    "hash": "0x32ec0eb26e2cb1579d3357583ccff7a874c37b623d0e77d292f3d288267c2d1b",
+    "link": "https://explorer-studio.genlayer.com/transactions/0x32ec0eb26e2cb1579d3357583ccff7a874c37b623d0e77d292f3d288267c2d1b",
     "sender": "0x4f05720358643Dfa19B157FeA5743Bbef60A3bd4",
-    "contract": "0x0Ee43b7C170899C2Fe170B0BaB7e9838703d0094",
+    "contract": "0x69DA8e01B076eaF6f06467F26b6dB437acA29e0c",
     "status": "FINALIZED",
     "result": "MAJORITY_AGREE",
     "execution": "SUCCESS",
     "leader_only": false,
     "votes": {
-      "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
-      "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
-      "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
-      "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+      "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+      "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+      "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+      "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
       "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree"
     },
     "deposit_wei": "25000000000008470",
     "latest-final": {
       "input": [
         0,
-        "...../...\\/...\\.........."
+        "Stay in the upper three rows and use at most five mirrors."
       ],
-      "label": "r983863b8bd344bc6",
+      "label": "five",
       "owner": "0x4f05720358643dfa19b157fea5743bbef60a3bd4",
       "proof": {
-        "mirrors": 4,
-        "path": [
-          10,
-          5,
-          6,
-          7,
-          8,
-          9,
-          14
-        ]
+        "best": 4,
+        "champion": "0x8a565a3d9dce5bb0b944f334ac009a1c307eccd6:rc3f25b51b7324f3a",
+        "entries": 1,
+        "status": "OPEN"
+      }
+    }
+  },
+  {
+    "label": "two",
+    "hash": "0x0e16064980ca10b6aad763c39bf81bbd9b68c6fdc32dcaed9f8f1a6b2bed7e00",
+    "link": "https://explorer-studio.genlayer.com/transactions/0x0e16064980ca10b6aad763c39bf81bbd9b68c6fdc32dcaed9f8f1a6b2bed7e00",
+    "sender": "0x4f05720358643Dfa19B157FeA5743Bbef60A3bd4",
+    "contract": "0x69DA8e01B076eaF6f06467F26b6dB437acA29e0c",
+    "status": "FINALIZED",
+    "result": "MAJORITY_AGREE",
+    "execution": "SUCCESS",
+    "leader_only": false,
+    "votes": {
+      "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+      "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+      "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "disagree",
+      "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+      "0xe358f855C96d8E7243836cf986eb037175B9467e": "disagree"
+    },
+    "deposit_wei": "25000000000008470",
+    "latest-final": {
+      "input": [
+        0,
+        "...../...\\/...\\..........",
+        "0x4f05720358643dfa19b157fea5743bbef60a3bd4:one"
+      ],
+      "label": "two",
+      "owner": "0x4f05720358643dfa19b157fea5743bbef60a3bd4",
+      "proof": {
+        "challenge": "0x4f05720358643dfa19b157fea5743bbef60a3bd4:one",
+        "route": {
+          "mirrors": 4,
+          "path": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9,
+            14
+          ]
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "label": "four",
+    "hash": "0xcf51b1fdf17cf9bce97cc4e27951089728ac3be8101692111babf47ec1646850",
+    "link": "https://explorer-studio.genlayer.com/transactions/0xcf51b1fdf17cf9bce97cc4e27951089728ac3be8101692111babf47ec1646850",
+    "sender": "0x4f05720358643Dfa19B157FeA5743Bbef60A3bd4",
+    "contract": "0x69DA8e01B076eaF6f06467F26b6dB437acA29e0c",
+    "status": "FINALIZED",
+    "result": "MAJORITY_DISAGREE",
+    "execution": "ERROR",
+    "leader_only": false,
+    "votes": {
+      "0x23A15A452F19D1B616276fedC5B8B51d69082959": "disagree",
+      "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "disagree",
+      "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "disagree",
+      "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "disagree",
+      "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle"
+    },
+    "deposit_wei": "25000000000008470",
+    "failure": "ValueError: invalid judgment"
+  },
+  {
+    "label": "six",
+    "hash": "0xf32a33a53f023d3a88ac281bf58748a820dbd48ffabe5368421099aab22c3f80",
+    "link": "https://explorer-studio.genlayer.com/transactions/0xf32a33a53f023d3a88ac281bf58748a820dbd48ffabe5368421099aab22c3f80",
+    "sender": "0x4f05720358643Dfa19B157FeA5743Bbef60A3bd4",
+    "contract": "0x69DA8e01B076eaF6f06467F26b6dB437acA29e0c",
+    "status": "FINALIZED",
+    "result": "MAJORITY_AGREE",
+    "execution": "SUCCESS",
+    "leader_only": false,
+    "votes": {
+      "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "disagree",
+      "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+      "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+      "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+      "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle"
+    },
+    "deposit_wei": "25000000000008470",
+    "latest-final": {
+      "input": [
+        0,
+        "...../...\\/...\\..........",
+        "0x4f05720358643dfa19b157fea5743bbef60a3bd4:three"
+      ],
+      "label": "six",
+      "owner": "0x4f05720358643dfa19b157fea5743bbef60a3bd4",
+      "proof": {
+        "challenge": "0x4f05720358643dfa19b157fea5743bbef60a3bd4:three",
+        "route": {
+          "mirrors": 4,
+          "path": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9,
+            14
+          ]
+        },
+        "status": "FAIL"
+      }
+    }
+  },
+  {
+    "label": "rc3f25b51b7324f3a",
+    "hash": "0xbc69407ba6c7425fa4d483a97f081a64cb3b830adc1a874a1c5644cdf3fcbf4e",
+    "link": "https://explorer-studio.genlayer.com/transactions/0xbc69407ba6c7425fa4d483a97f081a64cb3b830adc1a874a1c5644cdf3fcbf4e",
+    "sender": "0x8A565a3D9dcE5bB0B944F334ac009a1c307eCCD6",
+    "contract": "0x69DA8e01B076eaF6f06467F26b6dB437acA29e0c",
+    "status": "FINALIZED",
+    "result": "MAJORITY_AGREE",
+    "execution": "SUCCESS",
+    "leader_only": false,
+    "votes": {
+      "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+      "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+      "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+      "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+      "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+    },
+    "deposit_wei": "25000000000008470",
+    "latest-final": {
+      "input": [
+        0,
+        "...../...\\/...\\..........",
+        "0x4f05720358643dfa19b157fea5743bbef60a3bd4:five"
+      ],
+      "label": "rc3f25b51b7324f3a",
+      "owner": "0x8a565a3d9dce5bb0b944f334ac009a1c307eccd6",
+      "proof": {
+        "challenge": "0x4f05720358643dfa19b157fea5743bbef60a3bd4:five",
+        "route": {
+          "mirrors": 4,
+          "path": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9,
+            14
+          ]
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "label": "seven",
+    "hash": "0x58dfa41378046ee590b277bf5bc07fdb912f4776700a1d52377982a1b0cd5957",
+    "link": "https://explorer-studio.genlayer.com/transactions/0x58dfa41378046ee590b277bf5bc07fdb912f4776700a1d52377982a1b0cd5957",
+    "sender": "0x4f05720358643Dfa19B157FeA5743Bbef60A3bd4",
+    "contract": "0x69DA8e01B076eaF6f06467F26b6dB437acA29e0c",
+    "status": "FINALIZED",
+    "result": "MAJORITY_AGREE",
+    "execution": "SUCCESS",
+    "leader_only": false,
+    "votes": {
+      "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+      "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+      "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+      "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+      "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle"
+    },
+    "deposit_wei": "25000000000008470",
+    "latest-final": {
+      "input": [
+        1,
+        "Sweep across all five columns of the top row before descending to the exit."
+      ],
+      "label": "seven",
+      "owner": "0x4f05720358643dfa19b157fea5743bbef60a3bd4",
+      "proof": {
+        "best": 26,
+        "champion": "",
+        "entries": 0,
+        "status": "OPEN"
+      }
+    }
+  },
+  {
+    "label": "eight",
+    "hash": "0x5f11a69e40fff53472655b727a6457054d12f15b868d4376a4c50a6fecd3fc36",
+    "link": "https://explorer-studio.genlayer.com/transactions/0x5f11a69e40fff53472655b727a6457054d12f15b868d4376a4c50a6fecd3fc36",
+    "sender": "0x4f05720358643Dfa19B157FeA5743Bbef60A3bd4",
+    "contract": "0x69DA8e01B076eaF6f06467F26b6dB437acA29e0c",
+    "status": "FINALIZED",
+    "result": "MAJORITY_AGREE",
+    "execution": "SUCCESS",
+    "leader_only": false,
+    "votes": {
+      "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+      "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+      "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+      "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+      "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+    },
+    "deposit_wei": "25000000000008470",
+    "latest-final": {
+      "input": [
+        2,
+        "Touch the bottom edge before the top edge, with no more than six mirrors."
+      ],
+      "label": "eight",
+      "owner": "0x4f05720358643dfa19b157fea5743bbef60a3bd4",
+      "proof": {
+        "best": 26,
+        "champion": "",
+        "entries": 0,
+        "status": "OPEN"
       }
     }
   }

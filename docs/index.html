@@ -17,13 +17,44 @@
           <h1>Catch the <br /><em>light.</em></h1>
           <p>
             Tap a tile to rotate its mirror. Light every star and reach the ring
-            on the right. Try to use fewer mirrors.
+            on the right. Beat the brief with fewer mirrors. Ties keep the first
+            entry.
           </p>
           <select id="stage" aria-label="Chamber">
             <option value="0">01　First light</option>
             <option value="1">02　Undertow</option>
             <option value="2">03　High tide</option></select
           ><button id="reset">↺ Reset</button>
+          <div class="mission">
+            <select id="mode" aria-label="Challenge mode">
+              <option value="play">Join a challenge</option>
+              <option value="make">Write a challenge</option>
+            </select>
+            <div id="join">
+              <p id="brief"></p>
+              <small id="score"></small>
+              <details>
+                <summary>Load by challenge ID</summary>
+                <input
+                  id="ref"
+                  aria-label="Challenge ID"
+                  placeholder="0x…:label"
+                /><button id="load">Load</button>
+              </details>
+            </div>
+            <div id="make" hidden>
+              <textarea
+                id="rule"
+                maxlength="220"
+                aria-label="Challenge rule"
+                placeholder="Example: Visit the top edge before the last star."
+              ></textarea
+              ><small
+                >10–220 characters. Describe an observable path condition. The
+                brief stays public.</small
+              >
+            </div>
+          </div>
         </div>
         <div class="panel">
           <div class="field">
@@ -38,9 +69,10 @@
             ><span id="gate"></span>
           </div>
           <header><b id="count"></b><span id="cost"></span></header>
-          <button id="send">Record solution &nbsp; ↗</button>
+          <button id="send">Enter challenge &nbsp; ↗</button>
         </div>
       </section>
+      <aside id="verdict" aria-live="polite" hidden></aside>
       <footer>
         <div>
           Studionet · 61999 &nbsp; / &nbsp; Public input · Protocol deposit up
@@ -51,7 +83,11 @@
         <select id="case" aria-label="Example">
           <option>one</option>
           <option>two</option>
-          <option>three</option></select
+          <option>three</option>
+          <option>five</option>
+          <option>six</option>
+          <option>seven</option>
+          <option>eight</option></select
         ><button id="sample">Read chain example</button>
         <details id="result">
           <summary>Finalized record</summary>

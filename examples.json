@@ -1,14 +1,37 @@
 {
   "one": [
     0,
-    "...../...\\/...\\.........."
+    "Skim above the central stone without ever touching the top row."
   ],
   "two": [
-    1,
-    "/...\\...///.......\\......"
+    0,
+    "...../...\\/...\\..........",
+    "0x4f05720358643dfa19b157fea5743bbef60a3bd4:one"
   ],
   "three": [
+    0,
+    "Reach the top edge at least once before leaving."
+  ],
+  "four": [
+    0,
+    "...../...\\/...\\..........",
+    "0x4f05720358643dfa19b157fea5743bbef60a3bd4:three"
+  ],
+  "five": [
+    0,
+    "Stay in the upper three rows and use at most five mirrors."
+  ],
+  "six": [
+    0,
+    "...../...\\/...\\..........",
+    "0x4f05720358643dfa19b157fea5743bbef60a3bd4:three"
+  ],
+  "seven": [
+    1,
+    "Sweep across all five columns of the top row before descending to the exit."
+  ],
+  "eight": [
     2,
-    ".../\\.....\\...\\.....\\../."
+    "Touch the bottom edge before the top edge, with no more than six mirrors."
   ]
 }

@@ -205,3 +205,45 @@ svg {
     font-size: 27px;
   }
 }
+
+#verdict {
+  border-left: 4px solid currentColor;
+  padding: 16px;
+  margin: 16px 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+button:focus-visible {
+  outline: 3px solid #f79c51;
+}
+.mission {
+  border-top: 1px solid #548487;
+  margin-top: 20px;
+  padding-top: 16px;
+}
+.mission p {
+  color: #fff;
+  font-size: 19px;
+  margin: 12px 0;
+}
+.mission details {
+  margin-top: 12px;
+  cursor: pointer;
+}
+.mission textarea,
+.mission input {
+  display: block;
+  margin: 8px 0;
+  background: #0b202b;
+  color: white;
+  border: 1px solid #548487;
+  padding: 12px;
+  font: inherit;
+  width: 100%;
+}
+.mission textarea {
+  min-height: 110px;
+}
+#score {
+  overflow-wrap: anywhere;
+}

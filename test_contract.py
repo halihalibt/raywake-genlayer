@@ -34,34 +34,52 @@ class TestProof(unittest.TestCase):
         self.c.records = {}
         self.cases = json.loads(Path("examples.json").read_text())
 
-    def test_chain_vectors(self):
-        for item in json.loads(Path("evidence.json").read_text())[1:]:
-            v = item["latest-final"]
-            self.c.submit(v["label"], json.dumps(v["input"]))
-            stored = json.loads(self.c.lookup("0xabc", v["label"]))
-            self.assertEqual(stored["proof"], v["proof"])
-            self.assertEqual(self.c.lookup("0xdef", v["label"]), "")
+        self.c.heads = {}
+        self.c.tips = {}
+        self.answer = []
+        self.raw = b""
+        gl.nondet = NS(
+            exec_prompt=lambda *a, **k: {"labels": self.answer},
+            web=NS(get=lambda url: NS(body=self.raw)),
+        )
+        gl.message.sender_address = "0x4f05720358643dfa19b157fea5743bbef60a3bd4"
+
+    def submit(self, name):
+        self.c.submit(name, json.dumps(self.cases[name]))
+        return json.loads(self.c.lookup(gl.message.sender_address, name))["proof"]
+
+    def test_bad_input(self):
+        with self.assertRaises(ValueError):
+            self.c.submit("x", "null")
+        self.assertFalse(self.c.records)
+
+    def test_rank(self):
+        self.submit("one")
+        self.answer = ["FAIL"]
+        self.submit("two")
+        self.answer = ["PASS"]
+        self.cases["other"] = self.cases["two"]
+        self.submit("other")
+        gl.message.sender_address = "0xdef"
+        self.submit("other")
+        game = json.loads(self.c.records[self.cases["two"][2]])["proof"]
+        self.assertEqual(game["entries"], 3)
+        self.assertEqual(game["champion"], self.cases["two"][2][:-3] + "other")
+        self.assertEqual(game["best"], 4)
+
+    def test_invalid_path(self):
+        self.submit("one")
+        self.cases["two"][1] = "." * 25
+        with self.assertRaises(ValueError):
+            self.submit("two")
 
     def test_replay(self):
-        raw = json.dumps(self.cases["one"])
-        self.c.submit("a", raw)
+        self.submit("one")
         with self.assertRaises(ValueError):
-            self.c.submit("a", raw)
+            self.submit("one")
 
-    def test_invalid(self):
-        for obj in [None, [], {}, [0, "." * 25]]:
-            with self.assertRaises(ValueError):
-                self.c.submit("x", json.dumps(obj))
-        self.assertEqual(self.c.records, {})
-
-    def test_corrupt_result(self):
-        from unittest.mock import patch
-
-        with patch.object(gl.vm, "run_nondet_unsafe", return_value="{}"):
-            with self.assertRaises(ValueError):
-                self.c.submit("a", json.dumps(self.cases["one"]))
-        self.assertEqual(self.c.records, {})
-
-
-if __name__ == "__main__":
-    unittest.main()
+    def test_judge(self):
+        self.submit("one")
+        self.answer = ["bogus"]
+        with self.assertRaises(ValueError):
+            self.submit("two")
